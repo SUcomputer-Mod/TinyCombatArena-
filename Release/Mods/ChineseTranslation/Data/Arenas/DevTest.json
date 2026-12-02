@@ -1,0 +1,105 @@
+{
+  "Name": "Dev Battlefield",
+  "Map": "Fulda",
+  "Description": "Here's a cool description of a battle.",
+  "Thumbnail": "",
+  "StartTimeHours": 16.0,
+  "TimePasses": false,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Light Attack",
+  "PilotsAvailable": 4,
+
+  "Objectives": [
+    {"Name": "1.1", "Goal": "Capture", "Target": "Erfurt", "StarsAwarded": 1, "IsPrimary": true},
+    {"Name": "2.1", "Goal": "Disable", "Target": "Seebergen", "StarsAwarded": 1, "IsPrimary": true}
+  ],
+
+  "UseTickets": false,
+  "TicketsBlue": 300,
+  "TicketsRed": 300,
+
+  "Homebase": "Haina",
+  "StrategicTargets": [
+    {
+      "MapName": "Haina",
+      "DisplayName": "Haina Airfield",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Airfield": {
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"},
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"},
+          {"Faction": "USA", "Aircraft": "F4E", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"}
+        ]
+      },
+      "Formations": [
+        {"Name": "", "Faction": "USA", "Type": "ArmorM1", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USA", "Type": "Mechanized", "Role": "Capture", "Max": 1}
+      ]
+    },
+    {
+      "MapName": "Seebergen",
+      "DisplayName": "Seebergen Missile Site",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Formations": [
+        {"Name": "", "Faction": "USA", "Type": "ArmorM60", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USSR", "Type": "ArmorT62", "Role": "Hunt", "Max": 1}
+      ]
+    },
+    {
+      "MapName": "Rohrensee",
+      "DisplayName": "Rohrensee Airbase",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Airfield": {
+        "MapName": "Rohrensee",
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"},
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 1, "Loadout": "Dogfight", "Skill": "Veteran"}
+        ]
+      },
+      "Formations": [
+        {"Name": "", "Faction": "USA", "Type": "Mechanized", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USSR", "Type": "Mechanized", "Role": "Hunt", "Max": 1}
+      ]
+    },
+    {
+      "MapName": "Erfurt",
+      "DisplayName": "Efurt Aiport",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Airfield": {
+        "MapName": "Erfurt",
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "F4E", "Count": 1, "Loadout": "Air Superiority", "Skill": "Veteran"},
+          {"Faction": "USA", "Aircraft": "F4E", "Count": 1, "Loadout": "Air Superiority", "Skill": "Veteran"},
+          {"Faction": "USSR", "Aircraft": "Mig23MLA", "Count": 1, "Loadout": "Air Superiority", "Skill": "Veteran"},
+          {"Faction": "USSR", "Aircraft": "Mig23MLA", "Count": 1, "Loadout": "Air Superiority", "Skill": "Veteran"},
+          {"Faction": "USSR", "Aircraft": "Mig23MLA", "Count": 1, "Loadout": "Air Superiority", "Skill": "Veteran"},
+          {"Faction": "USSR", "Aircraft": "Mig23MLA", "Count": 1, "Loadout": "Air Superiority", "Skill": "Veteran"}
+        ]
+      },
+      "Formations": [
+        {"Name": "", "Faction": "USSR", "Type": "ArmorT80", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USSR", "Type": "Mechanized", "Role": "Capture", "Max": 1}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "BulletPools": {
+      "Machinegun": 3000,
+      "TankCannon": 100,
+      "AntiAir": 2000,
+      "Aircraft": 1000
+  },
+  "EffectPools": [
+    {"Name": "GrassMG", "Path": "Effects/Bullets/MG_GrassHit", "Count": 50},
+    {"Name": "WaterMG", "Path": "Effects/Bullets/MG_WaterHit", "Count": 50},
+    {"Name": "ExplosionMG", "Path": "Effects/Bullets/MG_Explosion", "Count": 50},
+    {"Name": "HitMG", "Path": "Effects/Bullets/MG_Hit", "Count": 50},
+    {"Name": "PenetrateMG", "Path": "Effects/Bullets/MG_Penetrate", "Count": 50},
+
+    {"Name": "GrassAC", "Path": "Effects/Bullets/AC_GrassHit", "Count": 50},
+    {"Name": "WaterAC", "Path": "Effects/Bullets/AC_WaterHit", "Count": 50},
+    {"Name": "ExplosionAC", "Path": "Effects/Bullets/AC_Explosion", "Count": 50},
+    {"Name": "HitAC", "Path": "Effects/Bullets/AC_Hit", "Count": 50},
+    {"Name": "PenetrateAC", "Path": "Effects/Bullets/AC_Penetrate", "Count": 50},
+
+    {"Name": "GrassAC_AP", "Path": "Effects/Bullets/AC_GrassHitAP", "Count": 50},
+    {"Name": "HitAC_AP", "Path": "Effects/Bullets/AC_HitAP", "Count": 50},
+    {"Name": "PenetrateAC_AP", "Path": "Effects/Bullets/AC_PenetrateAP", "Count": 50},
+
+    {"Name": "GrassCA", "Path": "Effects/Bullets/CA_GrassHit", "Count": 25},
+    {"Name": "WaterCA", "Path": "Effects/Bullets/CA_WaterHit", "Count": 25},
+    {"Name": "ExplosionCA", "Path": "Effects/Bullets/CA_Explosion", "Count": 50},
+    {"Name": "ExplosionFlakCA", "Path": "Effects/Bullets/CA_ExplosionFlak", "Count": 75},
+    {"Name": "HitCA", "Path": "Effects/Bullets/CA_Hit", "Count": 25},
+    {"Name": "PenetrateCA", "Path": "Effects/Bullets/CA_Penetrate", "Count": 25},
+
+    {"Name": "GrassCA_AP", "Path": "Effects/Bullets/CA_GrassHitAP", "Count": 25},
+    {"Name": "HitCA_AP", "Path": "Effects/Bullets/CA_HitAP", "Count": 25},
+    {"Name": "PenetrateCA_AP", "Path": "Effects/Bullets/CA_PenetrateAP", "Count": 25}
+  ]
+}

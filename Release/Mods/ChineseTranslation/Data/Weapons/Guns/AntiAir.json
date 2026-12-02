@@ -1,0 +1,83 @@
+[
+  {
+    "Name": "AZP-23",
+    "Bullet": "23mm AZP23",
+    "MuzzleFlash": "Effects/MuzzleFlash/ShilkaMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.05,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1000,
+      "Deviation": 0.4,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.2,
+      "IsContinuous": true,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  },
+  {
+    "Name": "S-68",
+    "Bullet": "57mm S68",
+    "MuzzleFlash": "Effects/MuzzleFlash/FlakMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.65,
+      "FireDelayRandomization": 0.2,
+      "MuzzleVelocity": 1000,
+      "Deviation": 5.0,
+      "UseSequentialFiring": false
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/KPVT",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.4,
+      "IsContinuous": false,
+      "MinRange": 5,
+      "MaxRange": 50
+    }
+  },
+  {
+    "Name": "M168",
+    "Bullet": "20mm M168",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.05,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1000,
+      "Deviation": 0.4,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.2,
+      "IsContinuous": true,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "Name": "USSR",
+  "Coalition": "Red",
+  "DisplayName": "Soviet Union",
+  "DisplayColor": [ 255, 94, 42 ],
+
+  "Formations": [
+    {
+      "Name": "ArmorT80",
+      "ShortName": "T-80B",
+      "DisplayName": "Armored - T-80",
+      "Groups": [
+        {"Unit": "T80B", "Count": "3"},
+        {"Unit": "T80B", "Count": "3"},
+        {"Unit": "ShilkaM3", "Count": "1"},
+        {"Unit": "ShilkaM3", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "ArmorT72",
+      "ShortName": "T-72",
+      "DisplayName": "Armored - T-72",
+      "Groups": [
+        {"Unit": "T72", "Count": "3"},
+        {"Unit": "T72", "Count": "3"},
+        {"Unit": "ShilkaM3", "Count": "1"},
+        {"Unit": "ShilkaM3", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "ArmorT62",
+      "ShortName": "T-62",
+      "DisplayName": "Armored - T-62",
+      "Groups": [
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "ZSU57", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "MechanizedBTR70",
+      "ShortName": "BTR-70",
+      "DisplayName": "Mechanized - BTR70",
+      "Groups": [
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "BTR70", "Count": "4"},
+        {"Unit": "BTR70", "Count": "4"},
+        {"Unit": "BTR70", "Count": "4"}
+      ]
+    },
+    {
+      "Name": "MechanizedBMP1",
+      "ShortName": "BMP-1",
+      "DisplayName": "Mechanized - BMP1",
+      "Groups": [
+        {"Unit": "T62Mod62", "Count": "4"},
+        {"Unit": "BMP1", "Count": "4"},
+        {"Unit": "BMP1", "Count": "4"},
+        {"Unit": "BMP1", "Count": "4"}
+      ]
+    },
+    {
+      "Name": "Shilka",
+      "ShortName": "Shilka M3",
+      "DisplayName": "AAA - Shilka",
+      "Groups": [
+        {"Unit": "ShilkaM3", "Count": "2"},
+        {"Unit": "T62Mod62", "Count": "3"},
+        {"Unit": "BTR70", "Count": "3"},
+        {"Unit": "ShilkaM3", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "ZSU57",
+      "ShortName": "ZSU-57-2",
+      "DisplayName": "AAA - ZSU-57-2",
+      "Groups": [
+        {"Unit": "ZSU57", "Count": "2"},
+        {"Unit": "T62Mod62", "Count": "3"},
+        {"Unit": "BTR70", "Count": "3"},
+        {"Unit": "ZSU57", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "SA9",
+      "ShortName": "SA-9",
+      "DisplayName": "SAM(IR) - SA-9",
+      "Groups": [
+        {"Unit": "SA9", "Count": "1"},
+        {"Unit": "SA9", "Count": "1"}
+      ]
+    }
+  ]
+}

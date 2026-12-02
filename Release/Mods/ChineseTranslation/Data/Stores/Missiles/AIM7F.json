@@ -1,0 +1,55 @@
+{
+  "Name": "AIM7F",
+  "DisplayName": "AIM-7F",
+  "Description": "Radar guided air to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Missiles/AIM7/AIM7F",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 235, 235, 231 ],
+  "Mass": 231.0,
+  "Length": 3.7,
+  "Diameter": 0.200,
+  "Drag": 0.05,
+
+  "MotorStages": [
+    {
+      "Duration": 4,
+      "Delay": 0.5,
+      "Thrust": 25,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    },
+    {
+      "Duration": 11,
+      "Delay": 4.5,
+      "Thrust": 4.5,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 10,
+    "MaxRange": 20000,
+    "EffectiveRange": 20000,
+    "SeekerDelay": 1.0,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 250,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "Map": "ActionIsland2",
+  "Description": "<color=yellow>Mechanized units</color> (APCs) will automatically move towards, and capture neighboring <color=yellow>Strategic Targets</color>. Protect your APCs while they capture the docks. Prevent the enemy APCs from capturing your airfield!",
+  "Tactical": "Both your home airfield, and docks have 3 waves of vehicles each. Keep the pressure up on the enemy home base!",
+  "Thumbnail": "MapThumbnails/C01/T01",
+  "StartTimeHours": 7.28,
+  "TimePasses": false,
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": [
+    "USA"
+  ],
+  "CoalitionsRed": [
+    "USSR"
+  ],
+  "InitialCamPosition": [
+    -3318.47852,
+    9.999793,
+    -1168.13391
+  ],
+  "InitialCamHeight": 4500.0,
+  "PlayerTicketCost": -1,
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "High Drag Bombs",
+  "PlayerAmmoBelt": "High Explosive",
+  "PilotsAvailable": 8,
+  "Objectives": [
+    {
+      "Name": "Capture",
+      "DisplayName": "Capture Sand Island Docks",
+      "Unit": "",
+      "Goal": "Capture",
+      "Target": "SandIslandDocks",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+    {
+      "Name": "ByakurenDefend",
+      "DisplayName": "Defend Sand Island Airfield",
+      "Unit": "",
+      "Goal": "Capture",
+      "Target": "Byakuren",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": true,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+    {
+      "Name": "NoLosses",
+      "DisplayName": "Prevent any friendly APCs from being lost",
+      "Unit": "",
+      "Goal": "BlueTicketsGreaterThan",
+      "Target": "",
+      "Value": 12,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": true,
+      "IsPrimary": false,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    }
+  ],
+  "TicketsBlue": 12,
+  "TicketsRed": -1,
+  "HomeBase": "Byakuren",
+  "StrategicTargets": [
+    {
+      "MapName": "Byakuren",
+      "DisplayName": "Sand Island Airfield",
+      "HudName": "Sand Island",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 12,
+      "MaxSupply": 12,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "APCs",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 1.0,
+          "IsProductionAllowed": true,
+          "Cost": 4,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [
+        "SandIslandSchool"
+      ]
+    },
+    {
+      "MapName": "SandIslandSchool",
+      "DisplayName": "School",
+      "HudName": "School",
+      "Faction": "Civilian",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [],
+      "Links": [
+        "Byakuren",
+        "SandIslandDocks"
+      ]
+    },
+    {
+      "MapName": "SandIslandDocks",
+      "DisplayName": "Docks",
+      "HudName": "Docks",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 9,
+      "MaxSupply": 9,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "Offense",
+          "Faction": "USSR",
+          "VehicleType": "BTR70",
+          "GroupSize": 3,
+          "GroupCount": 1,
+          "BuildTime": 3.0,
+          "IsProductionAllowed": true,
+          "Cost": 3,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [
+        "SandIslandSchool"
+      ]
+    }
+  ],
+  "Name": "T03"
+}

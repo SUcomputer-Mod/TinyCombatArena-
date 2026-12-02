@@ -1,0 +1,157 @@
+[
+  {
+    "Name": "73mm USSR HEAT",
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 100,
+    "ImpactPenetration": 1,
+    "ImpactForce": 20,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitCA",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA"
+  },
+  {
+    "Name": "105mm NATO",
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 150,
+    "ImpactPenetration": 8,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Medium",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "120mm NATO",
+    "BulletType": "TankShell",
+
+    "TracerColor": [255, 134, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 200,
+    "ImpactPenetration": 15,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Medium",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "115mm USSR",
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 160,
+    "ImpactPenetration": 7,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Medium",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  },
+  {
+    "Name": "125mm USSR",
+    "BulletType": "TankShell",
+
+    "TracerColor": [199, 255, 83],
+    "TracerSize": 0.3,
+    "TracerLength": 2,
+
+    "TimeToLive": 10,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 0,
+
+    "ImpactDamage": 220,
+    "ImpactPenetration": 15,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Medium",
+    "GroundImpactFxName": "GrassCA_AP",
+    "WaterImpactFxName": "WaterCA",
+    "HitFxName": "HitCA_AP",
+    "ExplodeFxName": "ExplosionCA",
+    "PenetrateFxName": "PenetrateCA_AP"
+  }
+]

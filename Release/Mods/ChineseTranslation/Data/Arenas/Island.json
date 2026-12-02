@@ -1,0 +1,490 @@
+{
+  "Map": "ActionIsland",
+  "Description": "The arena demo mission. This is a testbed for various mechanics, often changes to test the most recently implemented mechanics, and is not balanced particuarly well.\n\nMost recent test: SA-9 added to several bases, replacing some flak.",
+  "Tactical": "",
+  "Thumbnail": "",
+  "StartTimeHours": 10.0,
+  "TimePasses": false,
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": [
+    "USA"
+  ],
+  "CoalitionsRed": [
+    "USSR"
+  ],
+  "InitialCamPosition": [
+    -16405.0,
+    15.0,
+    -15068.0
+  ],
+  "InitialCamHeight": 2500.0,
+  "PlayerTicketCost": -1,
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Light Attack",
+  "PlayerAmmoBelt": "",
+  "PilotsAvailable": 4,
+  "Objectives": [
+    {
+      "Name": "1.1",
+      "DisplayName": "Capture Murasa",
+      "Unit": "",
+      "Goal": "Capture",
+      "Target": "Murasa",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+    {
+      "Name": "2.1",
+      "DisplayName": "Capture Toramaru",
+      "Unit": "",
+      "Goal": "Capture",
+      "Target": "Toramaru",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+    {
+      "Name": "3.1",
+      "DisplayName": "Disable Ichirin",
+      "Unit": "",
+      "Goal": "Disable",
+      "Target": "Ichirin",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": false,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    }
+  ],
+  "TicketsBlue": 30000,
+  "TicketsRed": 30000,
+  "HomeBase": "Nazrin",
+  "StrategicTargets": [
+    {
+      "MapName": "Nazrin",
+      "DisplayName": "Nazrin Army Airfield",
+      "HudName": "1. Nazrin",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 500,
+      "MaxSupply": 500,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": [
+          {
+            "Faction": "USA",
+            "WingName": "",
+            "Callsigns": [],
+            "Aircraft": "F5E",
+            "Count": 2,
+            "Loadout": "Dogfight",
+            "Skill": "Ace",
+            "Mission": "CombatAirPatrol",
+            "Stance": "Aggressive"
+          },
+          {
+            "Faction": "USA",
+            "WingName": "",
+            "Callsigns": [],
+            "Aircraft": "F5E",
+            "Count": 2,
+            "Loadout": "Dogfight",
+            "Skill": "Ace",
+            "Mission": "CombatAirPatrol",
+            "Stance": "Aggressive"
+          },
+          {
+            "Faction": "USA",
+            "WingName": "",
+            "Callsigns": [],
+            "Aircraft": "F4E",
+            "Count": 2,
+            "Loadout": "Dogfight",
+            "Skill": "Ace",
+            "Mission": "CombatAirPatrol",
+            "Stance": "Aggressive"
+          }
+        ]
+      },
+      "Groups": [
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 3,
+          "BuildTime": 7.0,
+          "IsProductionAllowed": true,
+          "Cost": 1,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M163",
+          "GroupSize": 2,
+          "GroupCount": 2,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 3,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M48Chap",
+          "GroupSize": 2,
+          "GroupCount": 2,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 3,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 2,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Kogasa",
+      "DisplayName": "Kogasa Arms Fort",
+      "HudName": "2. Kogasa",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 15,
+      "MaxSupply": 15,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 2,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "Maiden",
+          "Faction": "USA",
+          "VehicleType": "M1",
+          "GroupSize": 8,
+          "GroupCount": 1,
+          "BuildTime": 25.0,
+          "IsProductionAllowed": true,
+          "Cost": 5,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 4,
+          "GroupCount": 2,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Ichirin",
+      "DisplayName": "Ichirin Forward Base",
+      "HudName": "3. Ichirin",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 30,
+      "MaxSupply": 30,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 4,
+          "GroupCount": 3,
+          "BuildTime": 7.0,
+          "IsProductionAllowed": true,
+          "Cost": 1,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 4,
+          "GroupCount": 2,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "Unzan",
+          "Faction": "USSR",
+          "VehicleType": "T80B",
+          "GroupSize": 3,
+          "GroupCount": 2,
+          "BuildTime": 35.0,
+          "IsProductionAllowed": true,
+          "Cost": 3,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "ZSU57",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 70.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Murasa",
+      "DisplayName": "Murasa Garrison",
+      "HudName": "4. Murasa",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 30,
+      "MaxSupply": 30,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USA",
+          "VehicleType": "M163",
+          "GroupSize": 2,
+          "GroupCount": 2,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "Attack",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "ZSU57",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 60.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 70.0,
+          "IsProductionAllowed": true,
+          "Cost": 3,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airbase",
+      "HudName": "5. Shou",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 500,
+      "MaxSupply": 500,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": [
+          {
+            "Faction": "USSR",
+            "WingName": "",
+            "Callsigns": [],
+            "Aircraft": "Mig21bis",
+            "Count": 2,
+            "Loadout": "Dogfight",
+            "Skill": "Rookie",
+            "Mission": "CombatAirPatrol",
+            "Stance": "Aggressive"
+          },
+          {
+            "Faction": "USSR",
+            "WingName": "",
+            "Callsigns": [],
+            "Aircraft": "Mig21bis",
+            "Count": 2,
+            "Loadout": "Dogfight",
+            "Skill": "Rookie",
+            "Mission": "CombatAirPatrol",
+            "Stance": "Aggressive"
+          },
+          {
+            "Faction": "USSR",
+            "WingName": "",
+            "Callsigns": [],
+            "Aircraft": "Mig23MLA",
+            "Count": 2,
+            "Loadout": "Air Superiority",
+            "Skill": "Average",
+            "Mission": "CombatAirPatrol",
+            "Stance": "Aggressive"
+          }
+        ]
+      },
+      "Groups": [
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BTR70",
+          "GroupSize": 4,
+          "GroupCount": 3,
+          "BuildTime": 7.0,
+          "IsProductionAllowed": true,
+          "Cost": 1,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T80B",
+          "GroupSize": 2,
+          "GroupCount": 3,
+          "BuildTime": 20.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "Defend",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "ShilkaM3",
+          "GroupSize": 2,
+          "GroupCount": 2,
+          "BuildTime": 70.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "ZSU57",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 70.0,
+          "IsProductionAllowed": true,
+          "Cost": 2,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "SA9",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 90.0,
+          "IsProductionAllowed": true,
+          "Cost": 4,
+          "Mission": "DefendAA",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [],
+      "ClearDefaultLinks": false
+    }
+  ],
+  "CustomStrategicTargets": [],
+  "Name": "Island1"
+}

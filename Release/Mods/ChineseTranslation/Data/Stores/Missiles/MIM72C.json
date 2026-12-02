@@ -1,0 +1,49 @@
+{
+  "Name": "MIM72C",
+  "DisplayName": "MIM-72C",
+  "Description": "IR guided surface to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Missiles/AIM9/MIM72C",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 29, 35, 44 ],
+  "Mass": 85.0,
+  "Length": 2.9,
+  "Diameter": 0.127,
+  "Drag": 0.05,
+
+  "MotorStages": [
+    {
+      "Duration": 5.5,
+      "Delay": 0.0,
+      "Thrust": 12.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Infrared",
+    "MaxG": 15,
+    "MaxRange": 5000,
+    "EffectiveRange": 4500,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 150,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0,
+    "CountermeasureRate": 1.2
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

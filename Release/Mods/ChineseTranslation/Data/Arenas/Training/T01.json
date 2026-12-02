@@ -1,0 +1,138 @@
+{
+  "Map": "ActionIsland2",
+  "Description": "Familiarize yourself with the aircraft and the Sand Island Training Range.\n\nUse the <color=yellow>nav mode</color> (~ key, or holding the select next weapon) to find the airbases to land at.",
+  "Tactical": "",
+  "Thumbnail": "MapThumbnails/C01/T01",
+  "StartTimeHours": 10.0,
+  "TimePasses": false,
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": [
+    "USA"
+  ],
+  "CoalitionsRed": [
+    "USSR"
+  ],
+  "InitialCamPosition": [
+    -4481.0,
+    10.0,
+    -805.0
+  ],
+  "InitialCamHeight": 2500.0,
+  "PlayerTicketCost": -1,
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Clean",
+  "PlayerAmmoBelt": "",
+  "PilotsAvailable": 8,
+  "Objectives": [
+    {
+      "Name": "TakeoffFromByakuren2",
+      "DisplayName": "Takeoff from Sand Island",
+      "Unit": "_Player",
+      "Goal": "Takeoff",
+      "Target": "Byakuren",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": true
+    },
+    {
+      "Name": "LandAtShou",
+      "DisplayName": "Land at Toramaru",
+      "Unit": "_Player",
+      "Goal": "Land",
+      "Target": "Toramaru",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": true
+    },
+    {
+      "Name": "LandAtNazrin",
+      "DisplayName": "Land at Nazrin",
+      "Unit": "_Player",
+      "Goal": "Land",
+      "Target": "Nazrin",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": false,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": true
+    }
+  ],
+  "TicketsBlue": -1,
+  "TicketsRed": -1,
+  "HomeBase": "Byakuren",
+  "StrategicTargets": [
+    {
+      "MapName": "Nazrin",
+      "DisplayName": "Nazrin Army Airfield",
+      "HudName": "",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [],
+      "Links": [
+        "Byakuren",
+        "Toramaru"
+      ],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Byakuren",
+      "DisplayName": "Sand Island Airfield",
+      "HudName": "",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [],
+      "Links": [
+        "Nazrin"
+      ],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airbase",
+      "HudName": "",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [],
+      "Links": [
+        "Nazrin"
+      ],
+      "ClearDefaultLinks": false
+    }
+  ],
+  "CustomStrategicTargets": [],
+  "Name": "T01"
+}

@@ -1,0 +1,123 @@
+{
+  "Name": "River",
+  "Map": "RiverDemo",
+  "Description": "Here's a cool description of a battle.",
+  "Thumbnail": "",
+  "StartTimeHours": 16.0,
+  "TimePasses": false,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Light Attack",
+  "PilotsAvailable": 4,
+
+  "Objectives": [
+    {"Name": "1.1", "Goal": "Capture", "Target": "Erfurt", "StarsAwarded": 1, "IsPrimary": true},
+    {"Name": "2.1", "Goal": "Disable", "Target": "Seebergen", "StarsAwarded": 2, "IsPrimary": true}
+  ],
+
+  "UseTickets": false,
+  "TicketsBlue": 300,
+  "TicketsRed": 300,
+
+  "Homebase": "Reimu",
+  "StrategicTargets": [
+    {
+      "MapName": "Marisa",
+      "DisplayName": "Marisa Airfield",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Airfield": {
+        "MapName": "MarisaAirfield",
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 2, "Loadout": "Dogfight", "Skill": "Veteran", "Mission": "CombatAirPatrol"},
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 2, "Loadout": "Dogfight", "Skill": "Veteran", "Mission": "CombatAirPatrol"},
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 2, "Loadout": "Dogfight", "Skill": "Veteran", "Mission": "CombatAirPatrol"}
+        ]
+      },
+      "Formations": [
+        {"Name": "", "Faction": "USA", "Type": "Mechanized", "Role": "Capture", "Max": 1}
+      ]
+    },
+    {
+      "MapName": "Reimu",
+      "DisplayName": "Reimu Army Airbase",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Formations": [
+        {"Name": "", "Faction": "USA", "Type": "ArmorM60", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USA", "Type": "ArmorM1", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USSR", "Type": "ArmorT62", "Role": "Hunt", "Max": 1}
+      ],
+      "Airfield": {
+        "MapName": "ReimuAirfield"
+      }
+    },
+    {
+      "MapName": "Youmu",
+      "DisplayName": "Youmu Forward Airfield",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Formations": [
+        {"Name": "", "Faction": "USA", "Type": "Mechanized", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USSR", "Type": "Mechanized", "Role": "Hunt", "Max": 1}
+      ]
+    },
+    {
+      "MapName": "Yuyuko",
+      "DisplayName": "Yuyuko Airbase",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Airfield": {
+        "MapName": "YuyukoAirfield",
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 2, "Loadout": "Air Superiority", "Skill": "Veteran", "Mission": "CombatAirPatrol"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 2, "Loadout": "Air Superiority", "Skill": "Veteran", "Mission": "CombatAirPatrol"}
+        ]
+      },
+      "Formations": [
+        {"Name": "", "Faction": "USSR", "Type": "ArmorT62", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USSR", "Type": "Mechanized", "Role": "Capture", "Max": 1}
+      ]
+    },
+    {
+      "MapName": "Ran",
+      "DisplayName": "Ran Army Base",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Formations": [
+        {"Name": "", "Faction": "USSR", "Type": "ArmorT62", "Role": "Hunt", "Max": 1},
+        {"Name": "", "Faction": "USSR", "Type": "Mechanized", "Role": "Capture", "Max": 1}
+      ]
+    },
+    {
+      "MapName": "Yukari",
+      "DisplayName": "Yukari Airport",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Airfield": {
+        "MapName": "YukariAirfield",
+        "DefensiveFlights": [
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 2, "Loadout": "Dogfight", "Skill": "Veteran", "Mission": "CombatAirPatrol"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 2, "Loadout": "Dogfight", "Skill": "Veteran", "Mission": "CombatAirPatrol"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 2, "Loadout": "Dogfight", "Skill": "Veteran", "Mission": "CombatAirPatrol"}
+        ]
+      },
+      "Formations": [
+        {"Name": "", "Faction": "USSR", "Type": "Mechanized", "Role": "Capture", "Max": 1}
+      ]
+    }
+  ]
+}

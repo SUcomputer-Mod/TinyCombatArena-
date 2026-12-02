@@ -1,0 +1,112 @@
+{
+  "Name": "M163",
+  "ModelPath": "Vehicles/M113/M163",
+  "VisualSubmesh": "Model",
+  "HP": 100,
+  "Armor": 1,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "AAA",
+  "IsStatic": false,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.1} ],
+    "Radar": [ {"Angle": 0, "Signature": 1} ],
+    "Radiation": 1,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 2.6,
+    "Width": 2.6,
+    "Length": 4.8
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [
+    {
+     "Name": "VulcanRadar",
+      "MountPoint": "radar",
+      "Domain": "Air",
+      "MaxRange": 6000,
+      "EffectiveRange": 4000,
+      "MinAltitude": 50,
+      "Detectability": 1.0,
+      "FieldOfView": 360
+    }
+  ],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Weapon": "M168",
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "turret",
+        "TurretElevation": "gun",
+        "Barrels": [
+          {"Barrel": "gun", "FirePoint": "fire1"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 90,
+        "Elevation": 60,
+        "Depression": 5,
+        "TraverseSpeed": 90,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 5,
+        "PassiveResponseTime": 1,
+        "MaxRange": 3000,
+        "PriorityType": "Attacker",
+        "UsesSensor": "VulcanRadar",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 2,
+        "IsBurstFiring": true,
+        "BurstLength": 15,
+        "BurstDelay": 3
+      },
+      "Error": {
+        "Leading": 100,
+        "EffectiveRange": 750,
+        "FalloffRange": 1500,
+        "FalloffError": 250,
+        "OffsetSpeed": 0.5
+      },
+      "Recoil": { }
+    }
+  ]
+}

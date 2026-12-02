@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "M163",
+    "DisplayName": "M163 VADS",
+    "Category": "AirDefense",
+    "Filter": "Gun",
+    "Description": "Anti-aircraft adaptation of the M113 chassis utilizing an M61 typically mounted on aircraft. The M163 was designed to operate in tandem with the IR SAM equipped M48.",
+    "Tactics": "Rapid fire SPAA are extremely deadly up close, but their effectiveness rapidly falls off with distance. It's best to stay out of range of these when possible.\n\nLonger ranged and guided weapons are the safest way to dispatch SPAA."
+  },
+  {
+    "Name": "M48Chap",
+    "DisplayName": "M48",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A tracked surface to air missile carrier based on an M548 tracked carrier, which in turn was based on the M113 chassis. It's equipped with the quad-railed M54 launcher designed for the MIM-72. The M48 was designed to operate in tandem with the gatling gun equipped M163.",
+    "Tactics": "The M48 has a very short effective range due to short lived motor on its AIM-9 derived missile."
+  },
+  {
+    "Name": "ShilkaM3",
+    "DisplayName": "Shilka M3",
+    "Category": "AirDefense",
+    "Filter": "Gun",
+    "Description": "Updated version of the fearsome Shilka with an accurate radar guided gun.",
+    "Tactics": "Rapid fire SPAA are extremely deadly up close, but their effectiveness rapidly falls off with distance. It's best to stay out of range of these when possible.\n\nLonger ranged and guided weapons are the safest way to dispatch SPAA."
+  },
+  {
+    "Name": "ZSU57",
+    "DisplayName": "ZSU-57-2",
+    "Category": "AirDefense",
+    "Filter": "Gun",
+    "Description": "Basic air defense with a heavy punch and fragmentation rounds. These guns are highly inaccurate and used mostly for area denial.",
+    "Tactics": "While they have a slow rate of fire, the twin 57mm cannons can be devastating if they explode near a target. Due to the timed fuzing, it is possible to safely fly under the flak fire. The turret is manually aimed and operated, resulting in poor tracking and an inability to track fast moving targets.\n\nLonger ranged and guided weapons are the safest way to dispatch SPAA."
+  },
+  {
+    "Name": "SA2Launcher",
+    "DisplayName": "S-75 \"SA-2\"",
+    "Category": "AirDefense",
+    "Filter": "Stationary",
+    "Description": "Launcher for the V750 \"SA-2\".",
+    "Tactics": ""
+  },
+  {
+    "Name": "SA9",
+    "DisplayName": "Strela-1 \"SA-9\"",
+    "Category": "AirDefense",
+    "Filter": "Missile",
+    "Description": "A BRDM-2 fitted with a launcher for the infrared guided Strela-1 missile.",
+    "Tactics": "The Strela is a fast missile and deadly at close range, but its IR seeker can be easily spoofed with flares."
+  }
+]

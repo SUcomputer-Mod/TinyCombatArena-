@@ -1,0 +1,92 @@
+{
+  "Name": "SA9",
+  "ModelPath": "Vehicles/SA9/BRDMStrela1",
+  "VisualSubmesh": "Model",
+  "HP": 100,
+  "Armor": 1,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "SAM",
+  "IsStatic": false,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.1} ],
+    "Radar": [ {"Angle": 0, "Signature": 1} ],
+    "Radiation": 1,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 1.9,
+    "Width": 2.3,
+    "Length": 5.7
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "9M31",
+        "FireDelay": 15,
+        "LaunchSpeed": 25,
+        "ReloadTime": 90,
+        "ReloadCount": -1,
+        "HideMunition": true
+      },
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "brdm2_strela1_turret",
+        "TurretElevation": "strela1",
+        "LauncherMounts": ["Mount1", "Mount2", "Mount3", "Mount4"]
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 5000,
+        "PriorityType": "Attacker",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+          "AimTimeMin": 1,
+          "AimTimeMax": 3
+      },
+      "Motion": {
+        "ElevationSpeed": 15,
+        "Elevation": 45,
+        "Depression": 0,
+        "TraverseSpeed": 30,
+        "IsTraverseLimited": false
+      }
+    }
+  ]
+}

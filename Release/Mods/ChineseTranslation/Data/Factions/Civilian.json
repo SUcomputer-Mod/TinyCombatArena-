@@ -1,0 +1,7 @@
+{
+  "Name": "Civilian",
+  "Coalition": "Neutral",
+  "DisplayName": "Civilian",
+  "DisplayColor": [ 200, 200, 200 ],
+  "Hidden": true
+}

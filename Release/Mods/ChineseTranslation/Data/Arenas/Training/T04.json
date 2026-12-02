@@ -1,0 +1,269 @@
+{
+  "Map": "ActionIsland2",
+  "Description": "An armored convoy consisting of <color=yellow>T-72s</color> (6 armor), <color=yellow>T-62s</color> (5 armor), <color=yellow>BMP-1s</color> (2 armor), escorted by <color=yellow>anti-air ZSU-57s</color> (3 armor) is attacking an allied staging area. Destroy the armored convoy before they can destroy the APCs and light tanks!",
+  "Tactical": "<color=yellow>Tanks</color> are heavily armored units designed for destroying other ground vehicles. They have <color=yellow>accurate, long range guns</color> that can destroy valuable APCs completely uncontested. Their armor requires <color=yellow>specialized missiles</color> such as <color=yellow>AGM-64C</color>, or <color=yellow>anti-armor bombs</color> like the <color=yellow>Mk20</color> cluster bombs.\n\n<color=yellow>Armor Piercing rounds</color> can also be loaded into the gun's ammo belt, but these rounds are harder to aim and only work on lightly armored vehicles.",
+  "Thumbnail": "MapThumbnails/C01/T01",
+  "StartTimeHours": 7.28,
+  "TimePasses": false,
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": [
+    "USA"
+  ],
+  "CoalitionsRed": [
+    "USSR"
+  ],
+  "InitialCamPosition": [
+    -26693.0,
+    10.0,
+    -25497.0
+  ],
+  "InitialCamHeight": 10000.0,
+  "PlayerTicketCost": -1,
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Close Air Support",
+  "PlayerAmmoBelt": "Armor Piercing",
+  "PilotsAvailable": 8,
+  "Objectives": [
+    {
+      "Name": "DestroyArmorColumn",
+      "DisplayName": "Destroy Incoming Armored Column",
+      "Unit": "",
+      "Goal": "RedTicketsLessThan",
+      "Target": "",
+      "Value": 1,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": false,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+    {
+      "Name": "ProtectStaging",
+      "DisplayName": "Protect the Staging Area",
+      "Unit": "",
+      "Goal": "Capture",
+      "Target": "StagingArea",
+      "Value": 0,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": true,
+      "IsPrimary": true,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    },
+    {
+      "Name": "NoBlueLosses",
+      "DisplayName": "No Friendly Losses",
+      "Unit": "",
+      "Goal": "BlueTicketsGreaterThan",
+      "Target": "",
+      "Value": 14,
+      "StarsAwarded": 1,
+      "IsOneShot": true,
+      "IsFailing": true,
+      "IsPrimary": false,
+      "SetFlagOnCompletion": null,
+      "IsUnitPlayer": false
+    }
+  ],
+  "TicketsBlue": 15,
+  "TicketsRed": 12,
+  "HomeBase": "Toramaru",
+  "StrategicTargets": [
+    {
+      "MapName": "Murasa",
+      "DisplayName": "Murasa Airbase",
+      "HudName": "Murasa",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 20,
+      "MaxSupply": 20,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T62Mod62",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 5.0,
+          "IsProductionAllowed": true,
+          "Cost": 5,
+          "Mission": "Attack",
+          "MissionTarget": "StagingPoint"
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "BMP1",
+          "GroupSize": 4,
+          "GroupCount": 1,
+          "BuildTime": 10.0,
+          "IsProductionAllowed": true,
+          "Cost": 5,
+          "Mission": "Capture",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "ZSU57",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 15.0,
+          "IsProductionAllowed": true,
+          "Cost": 5,
+          "Mission": "Attack",
+          "MissionTarget": "StagingPoint"
+        },
+        {
+          "Name": "",
+          "Faction": "USSR",
+          "VehicleType": "T72",
+          "GroupSize": 2,
+          "GroupCount": 1,
+          "BuildTime": 20.0,
+          "IsProductionAllowed": true,
+          "Cost": 5,
+          "Mission": "Attack",
+          "MissionTarget": "StagingPoint"
+        }
+      ],
+      "Links": [
+        "Gohei"
+      ],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Gohei",
+      "DisplayName": "Gohei",
+      "HudName": "Gohei",
+      "Faction": "USSR",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": true,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [],
+      "Links": [
+        "Murasa",
+        "StagingPoint"
+      ],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "StagingPoint",
+      "DisplayName": "Staging Point",
+      "HudName": "Staging",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [
+        {
+          "Name": "StagingAPC",
+          "Faction": "USA",
+          "VehicleType": "M113",
+          "GroupSize": 10,
+          "GroupCount": 1,
+          "BuildTime": 0.1,
+          "IsProductionAllowed": true,
+          "Cost": 0,
+          "Mission": "None",
+          "MissionTarget": ""
+        },
+        {
+          "Name": "StagingTanks",
+          "Faction": "USA",
+          "VehicleType": "M60A1",
+          "GroupSize": 5,
+          "GroupCount": 1,
+          "BuildTime": 0.1,
+          "IsProductionAllowed": true,
+          "Cost": 0,
+          "Mission": "None",
+          "MissionTarget": ""
+        }
+      ],
+      "Links": [
+        "Gohei"
+      ],
+      "ClearDefaultLinks": false
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airfield",
+      "HudName": "Shou",
+      "Faction": "USA",
+      "Strength": 100.0,
+      "MaxStrength": 100.0,
+      "Supply": 30,
+      "MaxSupply": 30,
+      "IsInvincible": false,
+      "Airfield": {
+        "DefensiveFlights": []
+      },
+      "Groups": [],
+      "Links": [],
+      "ClearDefaultLinks": true
+    }
+  ],
+  "CustomStrategicTargets": [
+    {
+      "MapName": "Gohei",
+      "WorldPosition": [
+        -26590.2246,
+        72.5513458,
+        -22851.7813
+      ],
+      "Spawns": [],
+      "Heading": 308.767,
+      "Radius": 552.3
+    },
+    {
+      "MapName": "StagingPoint",
+      "WorldPosition": [
+        -30134.0,
+        19.7,
+        -29008.0
+      ],
+      "Spawns": [
+        {
+          "Position": [
+            -49.3118553,
+            -1.60242462,
+            63.6966057
+          ],
+          "Heading": 33.0
+        },
+        {
+          "Position": [
+            29.879303,
+            -1.60242081,
+            -2.301962
+          ],
+          "Heading": 34.0
+        }
+      ],
+      "Heading": 308.767,
+      "Radius": 125.0
+    }
+  ],
+  "Name": "T04"
+}

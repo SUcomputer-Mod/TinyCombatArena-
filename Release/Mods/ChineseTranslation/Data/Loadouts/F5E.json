@@ -1,0 +1,161 @@
+{
+  "Name": "F5E",
+  "AllowedStores": [
+    {
+      "Store": "AIM9L",
+      "MaxCountPerStation": {
+        "1": 1,
+        "2": 1,
+        "6": 1,
+        "7": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail"
+      }
+    },
+    {
+      "Store": "Mk82",
+      "MaxCountPerStation": {
+        "2": 1,
+        "3": 3,
+        "4": 5,
+        "5": 3,
+        "6": 1
+      },
+      "LauncherModelPaths": {
+        "2": "Launchers/BombTER",
+        "3": "Launchers/BombTER",
+        "4": "Launchers/BombMER5",
+        "5": "Launchers/BombMER5"
+      }
+    },
+    {
+      "Store": "Mk20",
+      "MaxCountPerStation": {
+        "2": 1,
+        "3": 3,
+        "4": 1,
+        "5": 3,
+        "6": 1
+      },
+      "LauncherModelPaths": {
+        "2": "Launchers/BombTER",
+        "3": "Launchers/BombTER"
+      }
+    },
+    {
+      "Store": "AGM65D",
+      "MaxCountPerStation": {
+        "2": 1,
+        "3": 1,
+        "5": 1,
+        "6": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/AGM65Launcher",
+        "3": "Launchers/AGM65LauncherX3"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Strike",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "Mk82",
+          "Count": 3
+        },
+        {
+          "Station": 5,
+          "Name": "Mk82",
+          "Count": 3
+        },
+        {
+          "Station": 7,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Defense",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "AGM65D",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "AGM65D",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Name": "Air Superiority",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 6,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "AIM9L",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

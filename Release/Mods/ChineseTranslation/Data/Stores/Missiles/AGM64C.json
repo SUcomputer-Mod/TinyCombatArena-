@@ -1,0 +1,48 @@
+{
+  "Name": "AGM64C",
+  "DisplayName": "AGM-64C",
+  "Description": "Laser guided air to ground missile",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Missiles/AGM64/AGM64",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 110, 110, 110 ],
+  "Mass": 45.0,
+  "Length": 1.8,
+  "Diameter": 0.25,
+  "Drag": 0.025,
+
+  "MotorStages": [
+    {
+      "Duration": 3.0,
+      "Delay": 0.0,
+      "Thrust": 8.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "Laser",
+    "MaxRange": 3000.0,
+    "EffectiveRange": 3000,
+    "MaxG": 8,
+    "SeekerDelay": 0.2,
+    "SeekerFOV": 30,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 120,
+    "SpeedMinimum": 60
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "SplashDamage": 10,
+    "ImpactDamage": 400,
+    "ImpactPenetration": 10,
+    "Force": 1500.0,
+    "Fuze": "Impact"
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall"
+  }
+}

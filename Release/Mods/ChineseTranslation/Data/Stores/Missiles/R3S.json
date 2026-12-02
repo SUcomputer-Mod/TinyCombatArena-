@@ -1,0 +1,46 @@
+{
+  "Name": "R3S",
+  "DisplayName": "R-3S",
+  "Description": "IR guided air to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Missiles/R3/R3S",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 101, 118, 87 ],
+  "Mass": 250.0,
+  "Length": 3.5,
+  "Diameter": 0.127,
+  "Drag": 0.05,
+
+  "MotorStages": [
+    {
+      "Duration": 6.0,
+      "Delay": 0.5,
+      "Thrust": 30.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "MaxG": 3,
+    "GuideType": "Infrared",
+    "SeekerDelay": 1,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 150,
+    "SpeedMinimum": 75
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 100,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

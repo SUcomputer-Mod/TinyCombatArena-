@@ -1,0 +1,16 @@
+{
+  "Name": "AV8B300GalL",
+  "DisplayName": "TK 2000LB",
+  "Description": "Extra fuel at the cost of increased weight and drag",
+  "StoreType": "FuelTank",
+  "ModelPath": "FuelTanks/AV8B/AV8B300GalL",
+  "DotColors": [ 157, 157, 157 ],
+  "Mass": 100.0,
+  "Length": 5.8,
+  "Diameter": 0.75,
+  "Drag": 0.1,
+
+  "Fuel": {
+    "FuelWeight": 900.0
+  }
+}

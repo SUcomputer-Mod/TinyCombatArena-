@@ -1,0 +1,26 @@
+[
+  {
+    "Name": "MIM72C",
+    "DisplayName": "MIM-72C",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "Based on the older AIM-9D, this version of the MIM-72 uses an all-aspect capable infrared seeker.",
+    "Tactics": "As the missile was originally designed as an air to air missile, the motor is very short lived, reducing the effective range dramatically. Its older seeker head is very susceptible to flares."
+  },
+  {
+    "Name": "V750",
+    "DisplayName": "V750 \"SA-2\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A ubuiquitous surface to air radar guided missile. Launched from strategic \"SA-2\" sites.",
+    "Tactics": "The V750 is a large and ungainly two-staged missile. While it carries a large warhead, it is easy to kinematically evade due to its size and poor tracking abilities"
+  },
+  {
+    "Name": "9M31",
+    "DisplayName": "9M31 \"SA-9\"",
+    "Category": "Munition",
+    "Filter": "SAM",
+    "Description": "A compact infrared guided surface to air missile designed alongside the man-portable Strela-2.",
+    "Tactics": "The Strela-1 is short ranged, but has good kinematic performance within that range. Its seeker can be fooled easily with flares."
+  }
+]

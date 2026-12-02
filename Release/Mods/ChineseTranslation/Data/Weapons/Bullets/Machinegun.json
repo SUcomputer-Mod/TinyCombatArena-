@@ -1,0 +1,64 @@
+[
+  {
+    "Name": "12.7 M2",
+    "BulletType": "Machinegun",
+
+    "TracerColor": [255, 215, 83],
+    "TracerSize": 0.15,
+    "TracerLength": 2,
+
+    "TimeToLive": 3,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 1,
+
+    "ImpactDamage": 12,
+    "ImpactPenetration": 1,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassMG",
+    "WaterImpactFxName": "WaterMG",
+    "HitFxName": "HitMG",
+    "ExplodeFxName": "ExplosionMG",
+    "PenetrateFxName": "PenetrateMG"
+  },
+  {
+    "Name": "14.5 KPVT",
+    "BulletType": "Machinegun",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.15,
+    "TracerLength": 2,
+
+    "TimeToLive": 3,
+    "Gravity": 5,
+    "IsThick": false,
+    "BulletDiameter": 1,
+
+    "ImpactDamage": 15,
+    "ImpactPenetration": 1,
+    "ImpactForce": 5,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": false,
+    "BlastRadius": 0.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 0,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassMG",
+    "WaterImpactFxName": "WaterMG",
+    "HitFxName": "HitMG",
+    "ExplodeFxName": "ExplosionMG",
+    "PenetrateFxName": "PenetrateMG"
+  }
+]

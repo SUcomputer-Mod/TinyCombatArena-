@@ -1,0 +1,67 @@
+{
+  "Name": "F16",
+  "AllowedStores": [
+    {
+      "Store": "AIM9L",
+      "MaxCountPerStation": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      },
+      "LauncherModelPaths": {
+        "1": "Launchers/AIM9Rail"
+      }
+    }
+  ],
+  "Loadouts": [
+    {
+      "Name": "Clean",
+      "NormalizedFuel": 1.0,
+      "Stores": []
+    },
+    {
+      "Name": "Dogfight",
+      "NormalizedFuel": 1.0,
+      "Stores": [
+        {
+          "Station": 1,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 2,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 3,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 7,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 8,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 9,
+          "Name": "AIM9L",
+          "Count": 1
+        },
+        {
+          "Station": 5,
+          "Name": "F16300Gal",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

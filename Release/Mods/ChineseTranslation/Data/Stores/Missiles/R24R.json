@@ -1,0 +1,48 @@
+{
+  "Name": "R24R",
+  "DisplayName": "R-24R",
+  "Description": "Radar guided air to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Missiles/R23/R24R",
+  "FireSound": "event:/Weapons/MissileLaunchMedium",
+  "DotColors": [ 235, 235, 235 ],
+  "Mass": 222.0,
+  "Length": 4.46,
+  "Diameter": 0.223,
+  "Drag": 0.05,
+
+  "MotorStages": [
+    {
+      "Duration": 5.0,
+      "Delay": 0.0,
+      "Thrust": 40.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 8,
+    "MaxRange": 20000,
+    "EffectiveRange": 20000,
+    "SeekerDelay": 0.5,
+    "SeekerFOV": 60,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 2.5,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 230,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 7.5
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "Name": "AIM9C",
+  "DisplayName": "AIM-9C",
+  "Description": "Radar guided air to air missile",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Missiles/AIM9/AIM9C",
+  "FireSound": "event:/Weapons/MissileLaunchLight",
+  "DotColors": [ 248, 248, 248 ],
+  "Mass": 88.0,
+  "Length": 2.9,
+  "Diameter": 0.127,
+  "Drag": 0.05,
+
+  "MotorStages": [
+    {
+      "Duration": 5.0,
+      "Delay": 0.0,
+      "Thrust": 13.0,
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Small"
+    }
+  ],
+  "Guidance": {
+    "GuideType": "SemiActiveRadar",
+    "MaxG": 8,
+    "MaxRange": 8000,
+    "EffectiveRange": 8000,
+    "SeekerDelay": 0.25,
+    "SeekerFOV": 30,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 75,
+    "SpeedMinimum": 50
+  },
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 15.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 100,
+    "Force": 1500.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 5.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}
