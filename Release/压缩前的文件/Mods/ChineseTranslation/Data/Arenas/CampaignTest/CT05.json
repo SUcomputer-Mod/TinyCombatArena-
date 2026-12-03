@@ -1,0 +1,81 @@
+{
+  "Name": "CT05",
+  "Map": "ActionIsland",
+  "Description": "Simple mission to test star pre-requsites. To unlock this mission, a certain number of stars (8) must have been reached.",
+  "Thumbnail": "",
+  "StartTimeHours": 10.0,
+  "TimePasses": false,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "InitialCamPosition": [-27558, 15, -28534],
+
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Light Attack",
+  "PilotsAvailable": 4,
+
+  "Objectives": [
+    {"Name": "DisableIchirin", "Goal": "Disable", "Target": "Ichirin", "StarsAwarded": 2, "IsPrimary": true},
+    {"Name": "CaptureMurasa", "Goal": "Capture", "Target": "Murasa", "StarsAwarded": 1}
+  ],
+
+  "UseTickets": false,
+  "TicketsBlue": 30000,
+  "TicketsRed": 30000,
+
+  "Homebase": "Toramaru",
+  "StrategicTargets": [
+    {
+      "MapName": "Ichirin",
+      "DisplayName": "Ichirin Forward Base",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 150,
+      "MaxSupply": 150,
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 3, "BuildTime": 7, "Cost": 1},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Attack", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2},
+        {"Name": "Unzan", "Faction": "USSR", "VehicleType": "T80B", "Mission": "Defend", "GroupSize": 3, "GroupCount": 2, "BuildTime": 35, "Cost": 3},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ZSU57", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 1, "BuildTime": 70, "Cost": 2}
+      ]
+    },
+    {
+      "MapName": "Murasa",
+      "DisplayName": "Murasa Garrison",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 150,
+      "MaxSupply": 150,
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M163", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 2, "BuildTime": 15, "Cost": 2},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ShilkaM3", "Mission": "DefendAA", "GroupSize": 4, "GroupCount": 1, "BuildTime": 70, "Cost": 2},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Defend", "GroupSize": 2, "GroupCount": 4, "BuildTime": 15, "Cost": 2}
+      ]
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airbase",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 500,
+      "MaxSupply": 500,
+      "Airfield": {
+        "DefensiveFlights": [
+        ]
+      },
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 2, "BuildTime": 5, "Cost": 1},
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 2, "BuildTime": 5, "Cost": 1},
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 2, "BuildTime": 5, "Cost": 1}
+      ]
+    }
+  ]
+}

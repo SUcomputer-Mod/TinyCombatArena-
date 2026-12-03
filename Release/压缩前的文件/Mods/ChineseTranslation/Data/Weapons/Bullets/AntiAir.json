@@ -1,0 +1,95 @@
+[
+  {
+    "Name": "20mm M168",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [255, 215, 83],
+    "TracerSize": 0.15,
+    "TracerLength": 2,
+
+    "TimeToLive": 3,
+    "Gravity": 3,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 10,
+    "ImpactPenetration": 0,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 15.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 5,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "23mm AZP23",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.15,
+    "TracerLength": 2,
+
+    "TimeToLive": 3,
+    "Gravity": 3,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 10,
+    "ImpactPenetration": 0,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": false,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 15.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 5,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "HitAC",
+    "ExplodeFxName": "ExplosionAC",
+    "PenetrateFxName": "PenetrateAC"
+  },
+  {
+    "Name": "57mm S68",
+    "BulletType": "AntiAir",
+
+    "TracerColor": [144, 255, 83],
+    "TracerSize": 0.15,
+    "TracerLength": 2,
+
+    "TimeToLive": 6,
+    "Gravity": 3,
+    "IsThick": true,
+    "BulletDiameter": 10.0,
+
+    "ImpactDamage": 0,
+    "ImpactPenetration": 0,
+    "ImpactForce": 50,
+    "IsFriendlyFireEnabled": false,
+
+    "ExplodeOnImpact": true,
+    "ExplodeOnTimeout": true,
+    "BlastRadius": 25.0,
+    "SplashPenetration": 0,
+    "SplashDamage": 25,
+
+    "CraterSize": "Small",
+    "GroundImpactFxName": "GrassAC",
+    "WaterImpactFxName": "WaterAC",
+    "HitFxName": "ExplosionFlakCA",
+    "ExplodeFxName": "ExplosionFlakCA",
+    "PenetrateFxName": "ExplosionFlakCA"
+  }
+]

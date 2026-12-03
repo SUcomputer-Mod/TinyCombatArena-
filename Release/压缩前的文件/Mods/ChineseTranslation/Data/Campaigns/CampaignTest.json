@@ -1,0 +1,35 @@
+{
+  "Name": "_CampaignTest",
+  "DisplayName": "Campaign Testing",
+  "IsHidden": true,
+  "Missions": [
+    {
+      "Name": "M1 Simple Mission",
+      "Arena": "CT01"
+    },
+    {
+      "Name": "M2 Secondary Objective",
+      "Arena": "CT02"
+    },
+    {
+      "Name": "M3 Multiple Secondaries",
+      "Arena": "CT03"
+    },
+    {
+      "Name": "M4 Mission Pre-requisite",
+      "Arena": "CT04",
+      "MissionRequired": "M3 Multiple Secondaries"
+    },
+    {
+      "Name": "M5 Star Pre-requisite",
+      "Arena": "CT05",
+      "StarsRequired": 8
+    },
+    {
+      "Name": "M6 Mission/Star Pre-requisites",
+      "Arena": "CT06",
+      "MissionRequired": "M5 Star Pre-requisite",
+      "StarsRequired": 12
+    }
+  ]
+}

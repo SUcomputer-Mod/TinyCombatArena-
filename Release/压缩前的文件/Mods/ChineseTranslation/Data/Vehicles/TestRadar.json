@@ -1,0 +1,52 @@
+{
+  "Name": "TestRadar",
+  "ModelPath": "Vehicles/TestLauncher/TestRadar",
+  "VisualSubmesh": "Model",
+  "HP": 50,
+  "Armor": 0,
+  "ViewRadius": 20,
+  "CaptureStrength": 0,
+  "EngineSound": "",
+  "TargetType": "Radar",
+  "IsStatic": true,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.1} ],
+    "Radar": [ {"Angle": 0, "Signature": 1} ],
+    "Radiation": 2,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 5.2,
+    "Width": 8.5,
+    "Length":8.5
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Spinners": [
+    {
+      "PartName": "Radar",
+      "Speed": [0, 90, 0]
+    }
+  ],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  }
+}

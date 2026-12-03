@@ -1,0 +1,56 @@
+[
+  {
+    "Name": "M2",
+    "Bullet": "12.7 M2",
+    "MuzzleFlash": "Effects/MuzzleFlash/MGMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.2,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 500,
+      "Deviation": 2.5,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/M2",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.2,
+      "IsContinuous": true,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  },
+  {
+    "Name": "KPVT",
+    "Bullet": "14.5 KPVT",
+    "MuzzleFlash": "Effects/MuzzleFlash/MGMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 100,
+    "Gun":
+    {
+      "FireDelay": 0.15,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 500,
+      "Deviation": 2.5,
+      "UseSequentialFiring": true
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/KPVT",
+      "IsLoopingAudio": false
+    },
+    "Shake":
+    {
+      "Power": 0.2,
+      "IsContinuous": true,
+      "MinRange": 5,
+      "MaxRange": 25
+    }
+  }
+]

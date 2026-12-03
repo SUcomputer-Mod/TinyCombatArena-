@@ -1,0 +1,18 @@
+[
+  {
+    "Name": "AGM65D",
+    "DisplayName": "AGM-65D",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "EO guided anti-tank missile. Has a powerful enough warhead to destroy any tank on impact. It is a very large and heavy missile, making it unwieldy at short range.\n\nIt uses a lofting guidance profile to boost range, and wings optimized for gliding.",
+    "Tactics": "The AGM-65D is a heavy anti-tank guided missile capable of destroying any vehicle in a single hit. Its extended range makes it useful for destroying short ranged air defence (SHORAD) from safety, but its size and weight makes it difficult to carry in numbers."
+  },
+  {
+    "Name": "AGM64C",
+    "DisplayName": "AGM-64C",
+    "Category": "Munition",
+    "Filter": "AGM",
+    "Description": "A relatively light and maneuverable laser guided anti-tank missile with a shaped charged warhead.\n\nAs an early example of an air-launched laser guided weapon, it has a limited range.",
+    "Tactics": "The laser guidance requires that the firing aircraft maintain a lock on the target all the way to impact, as switching the target mid-flight redirect the laser.\n\nBeware that the missile's small warhead may not completely destroy heavier tanks such as a T-80."
+  }
+]

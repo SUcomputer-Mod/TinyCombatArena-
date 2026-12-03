@@ -1,0 +1,52 @@
+{
+  "Name": "Ural375D",
+  "ModelPath": "Vehicles/Ural375/UralTruck",
+  "VisualSubmesh": "UralTruck",
+  "HP": 50,
+  "Armor": 0,
+  "ViewRadius": 8,
+  "CaptureStrength": 1,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "Vehicle",
+  "IsStatic": false,
+  "IsImportant": false,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.1} ],
+    "Radar": [ {"Angle": 0, "Signature": 1} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 3.2,
+    "Width": 2.6,
+    "Length": 7.8
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [ ]
+}

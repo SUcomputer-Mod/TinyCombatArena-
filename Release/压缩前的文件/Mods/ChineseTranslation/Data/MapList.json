@@ -1,0 +1,126 @@
+[
+  {
+    "Name": "ActionIsland2",
+    "DisplayName": "沙岛 (开发中)",
+    "Description": "<b>开发中岛屿地图</b>\n用于训练的小型岛链。\n\n尺寸: 50公里 x 50公里\n机场数量: 2",
+    "SceneName": "ActionIslandWIP",
+    "DefaultAirfield": "NazrinAirfield",
+    "ThumbnailPath": "MapThumbnails/SandIsland",
+    "Length": 50000,
+    "Width": 50000,
+    "IsSelectable": true,
+    "Airfields": [
+      { "Name": "NazrinAirfield", "DisplayName": "纳兹琳陆军机场" },
+      { "Name": "SandIslandBase", "DisplayName": "沙岛空军基地" },
+      { "Name": "Expeditionary", "DisplayName": "远征机场" },
+      { "Name": "ToramaruAirfield", "DisplayName": "虎丸空军基地" }
+    ],
+    "InstantAction": {
+      "Strike": [
+        {
+          "Name": "Nazrin",
+          "DisplayName": "陆军机场"
+        }
+      ]
+    },
+    "Factions":{
+      "Blue": ["USA"],
+      "Red": ["USSR"],
+      "Neutral": ["Civilian"]
+    }
+  },
+  {
+    "Name": "ActionIsland",
+    "DisplayName": "沙岛",
+    "Description": "用于训练的小型岛链。\n\n尺寸: 50公里 x 50公里\n机场数量: 2",
+    "SceneName": "ActionIsland",
+    "DefaultAirfield": "SandIslandBase",
+    "ThumbnailPath": "MapThumbnails/SandIsland",
+    "Length": 50000,
+    "Width": 50000,
+    "IsSelectable": true,
+    "Airfields": [
+      { "Name": "SandIslandBase", "DisplayName": "沙岛空军基地" },
+      { "Name": "Expeditionary", "DisplayName": "远征机场" },
+      { "Name": "NazrinAirfield", "DisplayName": "纳兹琳陆军机场" },
+      { "Name": "ToramaruAirfield", "DisplayName": "虎丸空军基地" }
+    ],
+    "InstantAction": {
+      "Strike": [
+        {
+          "Name": "Nazrin",
+          "DisplayName": "陆军机场"
+        }
+      ]
+    },
+    "Factions":{
+      "Blue": ["USA"],
+      "Red": ["USSR"],
+      "Neutral": ["Civilian"]
+    }
+  },
+  {
+    "Name": "RiverDemo",
+    "DisplayName": "西部洪泛区",
+    "Description": "有河流穿过的狭小争议地带。\n\n尺寸: 50公里 x 50公里\n机场数量: 4",
+    "SceneName": "RiverDemo",
+    "DefaultAirfield": "ReimuAirfield",
+    "ThumbnailPath": "MapThumbnails/Bridge",
+    "Length": 50000,
+    "Width": 50000,
+    "IsSelectable": false,
+    "Airfields": [
+      { "Name": "ReimuAirfield", "DisplayName": "博丽" },
+      { "Name": "MarisaAirfield", "DisplayName": "魔理沙" },
+      { "Name": "YuyukoAirfield", "DisplayName": "幽幽子" },
+      { "Name": "YukariAirfield", "DisplayName": "紫" }
+    ],
+    "InstantAction": {
+      "Strike": [
+        {
+          "Name": "N/A",
+          "DisplayName": "N/A",
+          "AttackSlots": 2,
+          "DefenseSlots": 2
+        }
+      ]
+    },
+    "Factions":{
+      "Blue": ["USA"],
+      "Red": ["USSR"],
+      "Neutral": ["Civilian"]
+    }
+  },
+  {
+    "Name": "Fulda",
+    "DisplayName": "富尔达缺口",
+    "Description": "东西方之间的边界。\n\n尺寸: 50公里 x 50公里\n机场数量: 4",
+    "SceneName": "Fulda",
+    "DefaultAirfield": "Haina",
+    "ThumbnailPath": "MapThumbnails/SandIsland",
+    "Length": 50000,
+    "Width": 50000,
+    "IsSelectable": false,
+    "Airfields": [
+      { "Name": "Fulda", "DisplayName": "富尔达陆军机场" },
+      { "Name": "Haina", "DisplayName": "海纳机场" },
+      { "Name": "Rohrensee", "DisplayName": "罗伦湖基地" },
+      { "Name": "Erfurt", "DisplayName": "埃尔福特机场" }
+    ],
+    "InstantAction": {
+      "Strike": [
+        {
+          "Name": "Camp",
+          "DisplayName": "营地",
+          "AttackSlots": 2,
+          "DefenseSlots": 3
+        }
+      ]
+    },
+    "Factions":{
+      "Blue": ["USA"],
+      "Red": ["USSR"],
+      "Neutral": ["Civilian"]
+    }
+  }
+]

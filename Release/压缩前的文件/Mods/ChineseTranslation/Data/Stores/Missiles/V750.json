@@ -1,0 +1,56 @@
+{
+  "Name": "V750",
+  "DisplayName": "V-750",
+  "Description": "Large and ungainly radar guided surface to air missile fired by the SA-2 system.",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Missiles/SA2/V750",
+  "FireSound": "event:/Weapons/MissileLaunchHeavy",
+  "DotColors": [ 234, 234, 234 ],
+  "Mass": 2300.0,
+  "Length": 8.2,
+  "Diameter": 0.75,
+  "Drag": 0.05,
+
+  "MotorStages": [
+    {
+      "Duration": 5.0,
+      "Delay": 0.0,
+      "Thrust": 200.0,
+      "Discard": "Booster",
+      "FXParent": "Motor1",
+      "FXName": "Effects/MissileMotors/Large"
+    },
+    {
+      "Duration": 15.0,
+      "Delay": 5.5,
+      "Thrust": 50.0,
+      "FXParent": "Motor2",
+      "FXName": "Effects/MissileMotors/Large"
+    }
+  ],
+  "Guidance":
+  {
+    "GuideType": "Command",
+    "Prediction": 0.5,
+    "MaxG": 5,
+    "SeekerDelay": 0.5,
+    "MaxTurnRate": 180,
+    "SpeedOptimal": 200,
+    "SpeedMinimum": 100
+  },
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 50,
+    "ImpactDamage": 0,
+    "SplashDamage": 180,
+    "Force": 5000.0,
+    "Fuze": "Proximity",
+    "ProximityDistance": 35,
+    "SelfDestruct": 30
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirMedium",
+    "Ground": "Effects/Explosion/ExplosionGroundMedium",
+    "Water": "Effects/Explosion/ExplosionWaterMedium"
+  }
+}

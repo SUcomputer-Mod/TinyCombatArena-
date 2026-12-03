@@ -1,0 +1,119 @@
+[
+  {
+    "Name": "Gsh23",
+    "Bullet": "23mm Gsh23",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 1000,
+    "Gun":
+    {
+      "FireDelay": 0.1,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 800,
+      "Deviation": 0.3,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "M39",
+    "Bullet": "20mm M61",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 1000,
+    "Gun":
+    {
+      "FireDelay": 0.1,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1000,
+      "Deviation": 0.3,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "M61",
+    "Bullet": "20mm M61",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": false,
+    "AmmoCount": 1000,
+    "Gun":
+    {
+      "FireDelay": 0.05,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1000,
+      "Deviation": 0.15,
+      "UseSequentialFiring": true,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  },
+  {
+    "Name": "GAU12",
+    "Bullet": "25mm GAU12 HE",
+    "MuzzleFlash": "Effects/MuzzleFlash/VulcanMuzzleFlash",
+    "UseAmmo": true,
+    "AmmoCount": 300,
+    "RecoilForce": 250,
+    "Gun":
+    {
+      "FireDelay": 0.05,
+      "FireDelayRandomization": 0.0,
+      "MuzzleVelocity": 1300,
+      "Deviation": 0.15,
+      "UseSequentialFiring": false,
+      "BurstLength": 0,
+      "BurstDelay": 0.1
+    },
+    "Audio":
+    {
+      "Sound": "event:/Weapons/GAU12",
+      "IsLoopingAudio": true
+    },
+    "Shake":
+    {
+      "Power": 0.02,
+      "IsContinuous": true,
+      "MinRange": 50,
+      "MaxRange": 100
+    }
+  }
+]

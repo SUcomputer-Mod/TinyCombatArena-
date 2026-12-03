@@ -1,0 +1,82 @@
+[
+  {
+    "Name": "M60A1",
+    "DisplayName": "M60A1",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Large mass produced MBT with an adequate gun and armor.",
+    "Tactics": ""
+  },
+  {
+    "Name": "M1",
+    "DisplayName": "M1",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A modern and survivable main battle tank with a turbine engine.",
+    "Tactics": ""
+  },
+  {
+    "Name": "M1A1",
+    "DisplayName": "M1A1",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A modern and survivable main battle tank with a turbine engine.\n\nThe A1 variant features a new cannon and improved armor.",
+    "Tactics": ""
+  },
+  {
+    "Name": "T62Mod62",
+    "DisplayName": "T-62 Mod.62",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Updated version of the widely exported T-62.",
+    "Tactics": ""
+  },
+  {
+    "Name": "T72",
+    "DisplayName": "T-72 Ural",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "A medium tank with with only slightly above average armor, but a cannon that lets it punch well above its weight.",
+    "Tactics": ""
+  },
+  {
+    "Name": "T80B",
+    "DisplayName": "T-80B",
+    "Category": "Vehicle",
+    "Filter": "Armor",
+    "Description": "Heavily armored and heavily armed, the T-80B is a complex and deadly tank.",
+    "Tactics": ""
+  },
+  {
+    "Name": "M113",
+    "DisplayName": "M113",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Ubiquitous and simple tracked troop transport. The chassis is used as the basis for many different vehicles.",
+    "Tactics": "A machine gun provides some self-defense against air attack."
+  },
+  {
+    "Name": "BTR70",
+    "DisplayName": "BTR-70",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Wheeled troop transport designed for rapid deployment of motorized troops.",
+    "Tactics": "A machine gun provides some self-defense against air attack."
+  },
+  {
+    "Name": "BMP1",
+    "DisplayName": "BMP-1",
+    "Category": "Vehicle",
+    "Filter": "Mechanized",
+    "Description": "Lightly armored mobile tracked transport with a 73mm HEAT cannon.",
+    "Tactics": "Unlike the other mechanized transports, the BMP-1 lacks a self-defense anti-air gun, making it easy pickings from the air.\n\nThe 73mm HEAT is very dangerous to other transports on the ground."
+  },
+  {
+    "Name": "Ural375D",
+    "DisplayName": "Ural-375D",
+    "Category": "Vehicle",
+    "Filter": "Transport",
+    "Description": "Universal truck that has been widely adapted into many roles.\n\nThis is the basic supply transport truck, capable of ferrying supplies between Strategic Targets.",
+    "Tactics": "Unarmored transport trucks are extremely susceptible to high explosive damage. HE gun rounds and airburst bombs, can decimate convoys."
+  }
+]

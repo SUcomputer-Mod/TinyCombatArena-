@@ -1,0 +1,29 @@
+{
+  "Name": "Mk82AB",
+  "DisplayName": "Mk82 Airburst",
+  "Description": "Low drag 500lb unguided explosive bomb with proximity fuze.",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Bombs/Mk80Series/Mk82",
+  "DotColors": [ 69, 76, 26 ],
+  "Mass": 227.0,
+  "Length": 2.25,
+  "Diameter": 0.275,
+  "Drag": 0.02,
+
+  "Warhead": {
+    "ArmTime": 3.0,
+    "BlastRadius": 125.0,
+    "ImpactDamage": 500,
+    "ImpactPenetration": 10,
+    "SplashDamage": 250,
+    "Force": 6000.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 30.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ExplosionAirSmall",
+    "Ground": "Effects/Explosion/ExplosionGroundSmall",
+    "Water": "Effects/Explosion/ExplosionWaterSmall",
+    "CraterSize": "Medium"
+  }
+}

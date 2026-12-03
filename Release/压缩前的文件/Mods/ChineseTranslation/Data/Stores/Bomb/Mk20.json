@@ -1,0 +1,38 @@
+{
+  "Name": "Mk20",
+  "DisplayName": "Mk20",
+  "Description": "Anti-tank cluster bomb",
+  "StoreType": "Munition",
+  "ModelPath": "Weapons/Bombs/Mk20/Mk20",
+  "DotColors": [ 215, 216, 210 ],
+  "Mass": 222.0,
+  "Length": 2.3,
+  "Diameter": 0.335,
+  "Drag": 0.05,
+
+  "Warhead": {
+    "ArmTime": 1.0,
+    "BlastRadius": 50.0,
+    "ImpactDamage": 0,
+    "SplashDamage": 100,
+    "SplashPenetration": 10,
+    "Force": 3000.0,
+    "Fuze": "Airburst",
+    "BurstHeight": 900.0,
+    "IsClusterMunition": true,
+    "BombletCount": 35,
+    "BombletSpread": 15.0
+  },
+  "Effects": {
+    "Air": "Effects/Explosion/ClusterAirBurst",
+    "Ground": "Effects/Explosion/ClusterGroundBurst",
+    "Water": "Effects/Impacts/WaterImpactSpike",
+    "CraterSize": "Medium"
+  },
+  "FinDeploy": {
+    "HasAnimation": true,
+    "Delay": 0.5,
+    "Deployed": "Mk20FinsDeployed",
+    "Retracted": "Mk20Fins"
+  }
+}

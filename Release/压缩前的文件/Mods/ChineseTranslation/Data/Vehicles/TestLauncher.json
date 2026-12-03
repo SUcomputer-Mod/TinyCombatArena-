@@ -1,0 +1,71 @@
+{
+  "Name": "TestLauncher",
+  "ModelPath": "Vehicles/TestLauncher/TestLauncher",
+  "VisualSubmesh": "Model",
+  "HP": 50,
+  "Armor": 0,
+  "ViewRadius": 16,
+  "CaptureStrength": 0,
+  "EngineSound": "",
+  "TargetType": "SAM",
+  "IsStatic": true,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.1} ],
+    "Radar": [ {"Angle": 0, "Signature": 1} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 9.5,
+    "Width": 4.0,
+    "Length":9.5
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Type": "Missile",
+      "Launcher": {
+        "Missile": "V750",
+        "FireDelay": 1,
+        "LaunchSpeed": 0,
+        "ReloadTime": 30,
+        "ReloadCount": 0,
+        "HideMunition": false
+      },
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "Turret",
+        "TurretElevation": "Rails"
+      },
+      "Motion": {
+        "ElevationSpeed": 15,
+        "Elevation": 60,
+        "Depression": 0,
+        "TraverseSpeed": 30,
+        "IsTraverseLimited": false
+      }
+    }
+  ]
+}

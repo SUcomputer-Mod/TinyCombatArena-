@@ -1,0 +1,87 @@
+{
+  "Name": "T02",
+  "Map": "ActionIsland2",
+  "Description": "Some missions will use the <color=yellow>attrition system</color>, shown as a bar at the top of the screen. <color=yellow>Destroy enemy ground forces</color> to bring the enemy reinforcements down to zero!\n\nAllied ground vehicles getting destroyed will also lower your own coalition's reinforcements! It's important to minimize your losses.",
+  "Tactical": "The enemy <color=yellow>BMP-1s</color> are troop carrying armored vehicles with a much more potent gun than your allied M113s armed only with machineguns. Don't let them get too close to your allies!",
+  "Thumbnail": "MapThumbnails/C01/T01",
+  "StartTimeHours": 11.0,
+  "TimePasses": false,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "InitialCamPosition": [-26298, 65, -16677],
+  "InitialCamHeight": 7500,
+
+  "PlayerTicketCost": 0,
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "High Drag Bombs",
+  "PlayerAmmoBelt": "High Explosive",
+  "PilotsAvailable": 8,
+
+  "Objectives": [
+    {
+      "Name": "RedTicketsMain", "DisplayName": "Deplete Red Forces",
+      "Goal": "RedTicketsLessThan", "Value": "1", "IsOneShot": true, "IsPrimary": true,
+      "StarsAwarded": 1
+    },
+    {
+      "Name": "HoldMurasa", "DisplayName": "Prevent Capture of Murasa Airbase",
+      "Goal": "RedTicketsLessThan", "Value": "1", "IsOneShot": true, "IsPrimary": true,
+      "IsFailing": true,
+      "StarsAwarded": 1
+    },
+    {
+      "Name": "BlueTicketsBonus", "DisplayName": "Keep Blue Attrition Above 15",
+      "Goal": "BlueTicketsGreaterThan", "Value": "15", "IsFailing": true, "IsOneShot": true,
+      "StarsAwarded": 1
+    }
+  ],
+
+  "TicketsBlue": 25,
+  "TicketsRed": 25,
+
+  "Homebase": "Murasa",
+  "StrategicTargets": [
+    {
+      "MapName": "Murasa",
+      "DisplayName": "Murasa Airbase",
+      "Faction": "USA",
+      "Strength": 100000,
+      "StrengthMax": 100000,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": true,
+      "Airfield": {
+        "MapName": "SandIslandBase"
+      },
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Defend", "GroupSize": 1, "GroupCount": 10, "BuildTime": 5, "Cost": 0}
+      ],
+      "Links": [
+        "Ichirin"
+      ]
+    },
+    {
+      "MapName": "Ichirin",
+      "DisplayName": "Ichirin Army Garrison",
+      "Faction": "USSR",
+      "Strength": 100000,
+      "StrengthMax": 100000,
+      "Supply": 0,
+      "MaxSupply": 0,
+      "IsInvincible": true,
+      "Groups": [
+        {"Name": "", "Faction": "USSR", "VehicleType": "BMP1", "Mission": "Attack", "GroupSize": 1, "GroupCount": 10, "BuildTime": 5, "Cost": 0}
+      ],
+      "Airfield": { },
+      "Links": [
+        "Murasa"
+      ]
+    }
+  ]
+}

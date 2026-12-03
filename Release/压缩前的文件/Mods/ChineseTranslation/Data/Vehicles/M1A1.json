@@ -1,0 +1,95 @@
+{
+  "Name": "M1A1",
+  "ModelPath": "Vehicles/M1/M1A1",
+  "VisualSubmesh": "Model",
+  "HP": 500,
+  "Armor": 10,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "Armor",
+  "IsStatic": false,
+  "IsImportant": false,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.1} ],
+    "Radar": [ {"Angle": 0, "Signature": 1} ],
+    "Radiation": 0,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 3.5,
+    "Width": 4.12,
+    "Length": 7.45
+  },
+  "Movement": {
+    "MaxSpeed": 20,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Weapon": "M256",
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "Turret",
+        "TurretElevation": "Gun",
+        "Barrels": [
+          {"Barrel": "Barrel", "FirePoint": "HpFire1"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 30,
+        "Elevation": 30,
+        "Depression": 5,
+        "TraverseSpeed": 30,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 1,
+        "PassiveResponseTime": 3,
+        "MaxRange": 2500,
+        "PriorityType": "Armor",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": true,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 3
+      },
+      "Error": {
+        "Leading": 0
+      },
+      "Recoil": {
+        "Distance": 0.25,
+        "Recovery": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "Name": "__C01",
+  "DisplayName": "Prelude",
+  "Missions": [
+    {
+      "Name": "Island Tour",
+      "Arena": "T01"
+    },
+    {
+      "Name": "Attrition",
+      "Arena": "T02"
+    },
+    {
+      "Name": "Capturing",
+      "Arena": "T03"
+    },
+    {
+      "Name": "Anti-Armor",
+      "Arena": "T04"
+    }
+   ]
+}

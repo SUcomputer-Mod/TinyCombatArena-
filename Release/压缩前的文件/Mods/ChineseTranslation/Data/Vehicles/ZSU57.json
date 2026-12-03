@@ -1,0 +1,106 @@
+{
+  "Name": "ZSU57",
+  "ModelPath": "Vehicles/ZSU-57-2/ZSU-57-2",
+  "VisualSubmesh": "Model",
+  "HP": 220,
+  "Armor": 3,
+  "ViewRadius": 8,
+  "CaptureStrength": 0,
+  "EngineSound": "event:/Vehicles/TankEngine",
+  "TargetType": "AAA",
+  "IsStatic": false,
+  "IsImportant": true,
+  "Signature": {
+    "Infrared": [ {"Angle": 0, "Signature": 0.1} ],
+    "Radar": [ {"Angle": 0, "Signature": 1} ],
+    "Radiation": 1,
+    "RadiationFOV": 360.0,
+    "Visual": 1
+  },
+  "Size": {
+    "Height": 2.7,
+    "Width": 3.2,
+    "Length": 6.2
+  },
+  "Movement": {
+    "MaxSpeed": 15,
+    "Acceleration": 10,
+    "TurnRate": 30
+  },
+  "Effects": {
+    "Disabled": "Effects/Explosion/ExplosionGroundMedium",
+    "Critical": "Effects/Wreck/WreckFire",
+    "Destroyed": "Effects/Explosion/ExplosionGroundMedium",
+    "Trail": "Effects/Movement/DustTrail",
+    "TrailOffset": 3
+  },
+  "Wreck": {
+    "TimeToLive": 600,
+    "CraterSize": 10,
+    "Effects": [
+      {"FX": "Effects/Wreck/WreckSmokeShort", "Chance": 50},
+      {"FX": "Effects/Wreck/WreckSmoke", "Chance": 30},
+      {"FX": "Effects/Wreck/WreckSmokeLinger", "Chance": 20}
+    ]
+  },
+  "Sensors": [],
+  "Scaling": {
+    "Enabled": true,
+    "Offset": 0,
+    "Power": 1
+  },
+  "Turrets": [
+    {
+      "Weapon": "S-68",
+      "Model": {
+        "TurretParent": "Model",
+        "TurretAzimuth": "Turret",
+        "TurretElevation": "Gun",
+        "Barrels": [
+          {"Barrel": "BarrelL", "FirePoint": "FireL"},
+          {"Barrel": "BarrelR", "FirePoint": "FireR"}
+        ]
+      },
+      "Motion": {
+        "ElevationSpeed": 15,
+        "Elevation": 75,
+        "Depression": 5,
+        "TraverseSpeed": 25,
+        "IsTraverseLimited": false,
+        "LeftLimit": 120,
+        "RightLimit": 120
+      },
+      "Targeting": {
+        "SelfTargeting": true,
+        "ResponseTime": 5,
+        "PassiveResponseTime": 5,
+        "MaxRange": 6000,
+        "PriorityType": "Attacker",
+        "UsesSensor": "",
+        "CanTargetAircraft": true,
+        "CanTargetVehicles": false,
+        "CanTargetShips": false,
+        "CanTargetStructures": false
+      },
+      "Firing": {
+        "AimTimeMin": 1,
+        "AimTimeMax": 5,
+        "BurstLength": 5,
+        "BurstDelay": 5,
+        "UseTimedFuze": true
+      },
+      "Error": {
+        "Leading": 150,
+        "EffectiveRange": 300,
+        "FalloffRange": 1000,
+        "FalloffError": 500,
+        "MinHeight": 200,
+        "OffsetSpeed": 0.3
+      },
+      "Recoil": {
+        "Distance": 0.35,
+        "Recovery": 1.5
+      }
+    }
+  ]
+}

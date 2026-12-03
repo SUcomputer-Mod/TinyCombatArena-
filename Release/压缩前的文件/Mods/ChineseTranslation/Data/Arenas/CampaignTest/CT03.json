@@ -1,0 +1,125 @@
+{
+  "Name": "CT03",
+  "Map": "ActionIsland",
+  "Description": "This mission has multiple secondary objectives, rewarding even more stars over.\n\nSecondary objectives can be completed even after the mission is complete.",
+  "Thumbnail": "",
+  "StartTimeHours": 10.0,
+  "TimePasses": false,
+
+  "PlayerFaction": "USA",
+  "CoalitionsBlue": ["USA"],
+  "CoalitionsRed": ["USSR"],
+
+  "InitialCamPosition": [-16405, 15, -15068],
+
+  "SelectedAircraft": "AV8B",
+  "PlayableAircraft": [
+    "AV8B"
+  ],
+  "PlayerLoadout": "Light Attack",
+  "PilotsAvailable": 4,
+
+  "Objectives": [
+    {"Name": "DisableShou2", "Goal": "Disable", "Target": "Toramaru", "StarsAwarded": 2, "IsPrimary": true},
+    {"Name": "DisableIch", "Goal": "Disable", "Target": "Ichirin", "StarsAwarded": 1},
+    {"Name": "DisableMur", "Goal": "Disable", "Target": "Murasa", "StarsAwarded": 1}
+  ],
+
+  "UseTickets": false,
+  "TicketsBlue": 30000,
+  "TicketsRed": 30000,
+
+  "Homebase": "Nazrin",
+  "StrategicTargets": [
+    {
+      "MapName": "Nazrin",
+      "DisplayName": "Nazrin Army Airfield",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 500,
+      "MaxSupply": 500,
+      "Airfield": {
+        "DefensiveFlights": [
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 2, "Loadout": "Dogfight", "Skill": "Ace", "Mission": "CombatAirPatrol"},
+          {"Faction": "USA", "Aircraft": "F5E", "Count": 2, "Loadout": "Dogfight", "Skill": "Ace", "Mission": "CombatAirPatrol"},
+          {"Faction": "USA", "Aircraft": "F4E", "Count": 2, "Loadout": "Dogfight", "Skill": "Ace", "Mission": "CombatAirPatrol"}
+        ]
+      },
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 3, "BuildTime": 7, "Cost": 1},
+        {"Name": "", "Faction": "USA", "VehicleType": "M163", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 2, "BuildTime": 15, "Cost": 3},
+        {"Name": "", "Faction": "USA", "VehicleType": "M60A1", "Mission": "Defend", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2}
+      ]
+    },
+    {
+      "MapName": "Kogasa",
+      "DisplayName": "Kogasa Arms Fort",
+      "Faction": "USA",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 15,
+      "MaxSupply": 15,
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M60A1", "Mission": "Defend", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2},
+        {"Name": "Maiden", "Faction": "USA", "VehicleType": "M1", "Mission": "Attack", "GroupSize": 8, "GroupCount": 1, "BuildTime": 25, "Cost": 5},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Attack", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2}
+      ],
+      "Airfield": {
+        "MapName": "Kogasa"
+      }
+    },
+    {
+      "MapName": "Ichirin",
+      "DisplayName": "Ichirin Forward Base",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 15,
+      "MaxSupply": 15,
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M113", "Mission": "Capture", "GroupSize": 4, "GroupCount": 3, "BuildTime": 7, "Cost": 1},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Attack", "GroupSize": 4, "GroupCount": 2, "BuildTime": 15, "Cost": 2},
+        {"Name": "Unzan", "Faction": "USSR", "VehicleType": "T80B", "Mission": "Defend", "GroupSize": 3, "GroupCount": 2, "BuildTime": 35, "Cost": 3},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ZSU57", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 1, "BuildTime": 70, "Cost": 2}
+      ]
+    },
+    {
+      "MapName": "Murasa",
+      "DisplayName": "Murasa Garrison",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 15,
+      "MaxSupply": 15,
+      "Groups": [
+        {"Name": "", "Faction": "USA", "VehicleType": "M60A1", "Mission": "Attack", "GroupSize": 4, "GroupCount": 1, "BuildTime": 15, "Cost": 2},
+        {"Name": "", "Faction": "USA", "VehicleType": "M163", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 2, "BuildTime": 15, "Cost": 2},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T62Mod62", "Mission": "Attack", "GroupSize": 4, "GroupCount": 1, "BuildTime": 15, "Cost": 2},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ZSU57", "Mission": "DefendAA", "GroupSize": 4, "GroupCount": 1, "BuildTime": 70, "Cost": 2}
+      ]
+    },
+    {
+      "MapName": "Toramaru",
+      "DisplayName": "Shou Airbase",
+      "Faction": "USSR",
+      "Strength": 100,
+      "StrengthMax": 100,
+      "Supply": 500,
+      "MaxSupply": 500,
+      "Airfield": {
+        "DefensiveFlights": [
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 2, "Loadout": "Dogfight", "Skill": "Rookie", "Mission": "CombatAirPatrol"},
+          {"Faction": "USSR", "Aircraft": "Mig21bis", "Count": 2, "Loadout": "Dogfight", "Skill": "Rookie", "Mission": "CombatAirPatrol"},
+          {"Faction": "USSR", "Aircraft": "Mig23MLA", "Count": 2, "Loadout": "Air Superiority", "Skill": "Average", "Mission": "CombatAirPatrol"}
+        ]
+      },
+      "Groups": [
+        {"Name": "", "Faction": "USSR", "VehicleType": "BTR70", "Mission": "Capture", "GroupSize": 4, "GroupCount": 3, "BuildTime": 7, "Cost": 1},
+        {"Name": "", "Faction": "USSR", "VehicleType": "T80B", "Mission": "Defend", "GroupSize": 2, "GroupCount": 3, "BuildTime": 20, "Cost": 2},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ShilkaM3", "Mission": "DefendAA", "GroupSize": 2, "GroupCount": 2, "BuildTime": 70, "Cost": 2},
+        {"Name": "", "Faction": "USSR", "VehicleType": "ZSU57", "Mission": "DefendAA", "GroupSize": 4, "GroupCount": 1, "BuildTime": 70, "Cost": 2}
+      ]
+    }
+  ]
+}

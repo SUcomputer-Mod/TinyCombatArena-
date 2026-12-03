@@ -1,0 +1,74 @@
+{
+  "Name": "USA",
+  "Coalition": "Blue",
+  "DisplayName": "United States",
+  "DisplayColor": [ 144, 203, 255 ],
+
+  "Formations": [
+    {
+      "Name": "ArmorM1",
+      "ShortName": "M1",
+      "DisplayName": "Armored - M1",
+      "Groups": [
+        {"Unit": "M1", "Count": "4"},
+        {"Unit": "M1", "Count": "4"},
+        {"Unit": "M1", "Count": "4"},
+        {"Unit": "M163", "Count": "1"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "ArmorM1A1",
+      "ShortName": "M1A1",
+      "DisplayName": "Armored - M1A1",
+      "Groups": [
+        {"Unit": "M1A1", "Count": "4"},
+        {"Unit": "M60A1", "Count": "4"},
+        {"Unit": "M163", "Count": "1"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "ArmorM60",
+      "ShortName": "M60A1",
+      "DisplayName": "Armored - M60",
+      "Groups": [
+        {"Unit": "M60A1", "Count": "4"},
+        {"Unit": "M60A1", "Count": "4"},
+        {"Unit": "M60A1", "Count": "4"},
+        {"Unit": "M163", "Count": "1"}
+      ]
+    },
+    {
+      "Name": "Mechanized",
+      "ShortName": "M113",
+      "DisplayName": "Mechanized - M113",
+      "Groups": [
+        {"Unit": "M60A1", "Count": "4"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M113", "Count": "4"},
+        {"Unit": "M113", "Count": "4"}
+      ]
+    },
+    {
+      "Name": "Vulcan",
+      "ShortName": "M163",
+      "DisplayName": "AAA - M163",
+      "Groups": [
+        {"Unit": "M163", "Count": "2"},
+        {"Unit": "M60A1", "Count": "3"},
+        {"Unit": "M113", "Count": "3"},
+        {"Unit": "M163", "Count": "2"}
+      ]
+    },
+    {
+      "Name": "M48SAM",
+      "ShortName": "M48",
+      "DisplayName": "SAM(IR) - M48",
+      "Groups": [
+        {"Unit": "M48Chap", "Count": "1"},
+        {"Unit": "M48Chap", "Count": "1"}
+      ]
+    }
+  ]
+}
